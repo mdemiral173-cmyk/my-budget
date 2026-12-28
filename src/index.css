@@ -1,0 +1,138 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-canvas: #F3F6F5;
+    --bg-surface: #FFFFFF;
+    --bg-surface-elevated: #EAF0EE;
+    --border-subtle: rgba(15, 23, 26, 0.09);
+    --text-primary: #0F171A;
+    --text-secondary: #47585F;
+    --text-muted: #6C7D84;
+    --accent-income: #16A34A;
+    --accent-expense: #DC2626;
+    --accent-amber: #D97706;
+  }
+
+  .dark {
+    --bg-canvas: #0F171A;
+    --bg-surface: #162024;
+    --bg-surface-elevated: #1D2B30;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --text-primary: #F1F5F6;
+    --text-secondary: #A9BBC2;
+    --text-muted: #788E96;
+    --accent-income: #22C55E;
+    --accent-expense: #EF4444;
+    --accent-amber: #F59E0B;
+  }
+
+  /* CRITICAL SCROLL GUARANTEE: Never set overflow: hidden or height: 100vh on html, body, #root */
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-y: contain;
+  }
+
+  #root {
+    min-height: 100dvh;
+    width: 100%;
+  }
+
+  /* Mobile keyboard zoom prevention: all inputs >= 16px */
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+    line-height: 1.45;
+  }
+
+  /* Touch responsiveness across One UI & HyperOS */
+  button,
+  [role="button"],
+  a {
+    touch-action: manipulation;
+  }
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.app-surface {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06), 0 8px 24px -12px rgba(0, 0, 0, 0.25);
+}
+
+.dark .app-surface {
+  background: linear-gradient(180deg, rgba(28, 41, 46, 0.72) 0%, #162024 100%);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 12px 28px -16px rgba(0, 0, 0, 0.65);
+}
+
+.app-surface-elevated {
+  background-color: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.touch-target {
+  min-width: 44px;
+  min-height: 44px;
+  touch-action: manipulation;
+}
+
+/* Smooth subtle scrollbars for preview boxes & horizontal tables */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+
+@keyframes toastIn {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -14px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+  }
+}
+
+.animate-toast {
+  animation: toastIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Recharts focus outline cleanup on mobile taps */
+.recharts-wrapper,
+.recharts-surface,
+.recharts-wrapper svg:focus {
+  outline: none !important;
+}

@@ -1,0 +1,26 @@
+{
+  "name": "My Budget",
+  "short_name": "My Budget",
+  "description": "My Budget — Çevrimdışı çalışan, dinamik şemalı kişisel gelir-gider, bütçe ve kredi kartı takip uygulaması.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0F171A",
+  "background_color": "#0F171A",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
