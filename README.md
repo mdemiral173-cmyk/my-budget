@@ -4,9 +4,10 @@ Mobil öncelikli (Samsung Galaxy S25 Ultra ve Xiaomi Redmi Note 13 Pro 5G uyumlu
 
 ## Android APK İndirme
 
-En güncel imzalı APK dosyalarını [Releases](https://github.com/mdemiral173-cmyk/my-budget/releases) sayfasından doğrudan telefonunuza indirebilirsiniz:
-- **My-Budget-v1.0.0-Simge1.apk** — Ana ekran simgesi 1 (Erkek karakter)
-- **My-Budget-v1.0.0-Simge2.apk** — Ana ekran simgesi 2 (Kadın karakter)
+En güncel imzalı APK dosyalarını doğrudan telefonunuza tek dokunuşla indirebilirsiniz:
+- **[My-Budget-v1.0.0-Simge1.apk İndir (Erkek Karakter)](https://github.com/mdemiral173-cmyk/my-budget/raw/v1.0.0/releases/My-Budget-v1.0.0-Simge1.apk)**
+- **[My-Budget-v1.0.0-Simge2.apk İndir (Kadın Karakter)](https://github.com/mdemiral173-cmyk/my-budget/raw/v1.0.0/releases/My-Budget-v1.0.0-Simge2.apk)**
+- Tüm sürümler: [GitHub Releases](https://github.com/mdemiral173-cmyk/my-budget/releases)
 
 ## Özellikler
 - **Özet & Yığılmalı Nakit Akışı Grafiği:** Aylık gelir bazlı yığılmalı gider sütunları, net tasarruf katmanı, gelir aşımı uyarısı, yaklaşan ödeme uyarıları (≤7 gün), acil durum fonu ve kategori bütçe limitleri.
